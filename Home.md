@@ -14,5 +14,5 @@
 
 [Reading Notes 6](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-notes-class-06)
 
-[REading notes 7](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-notes-class-07)
+[Reading notes 7](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-notes-class-07)
 
