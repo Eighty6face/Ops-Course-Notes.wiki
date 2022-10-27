@@ -1,3 +1,5 @@
 ## Welcome to the Ops-Course-Notes wiki!
 
 # Table of Contents
+
+[Reading Notes 1](https://github.com/Eighty6face/Ops-Course-Notes.wiki.git)
