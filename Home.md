@@ -4,3 +4,4 @@
 
 [Reading Notes 1](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-notes-class-01)
 
+[Reading Notes 2](https://github.com/Eighty6face/Ops-Course-Notes/wiki/reading-notes-class-02)
