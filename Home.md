@@ -8,4 +8,6 @@
 
 [Reading Notes 3](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-Class-03)
 
+[Reading Notes 4](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-Class-04)
+
 
