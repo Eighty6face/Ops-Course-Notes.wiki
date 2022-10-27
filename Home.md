@@ -2,3 +2,5 @@
 
 # Table of Contents
 
+[Reading Notes 1](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-notes-class-01)
+
