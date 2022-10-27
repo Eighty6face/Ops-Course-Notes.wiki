@@ -7,3 +7,5 @@
 [Reading Notes 2](https://github.com/Eighty6face/Ops-Course-Notes.wiki.git)
 
 [Reading Notes 3](https://github.com/Eighty6face/Ops-Course-Notes.wiki.git)
+
+[Reading Notes 4](https://github.com/Eighty6face/Ops-Course-Notes.wiki.git)
