@@ -18,5 +18,5 @@
 
 [Reading Notes 8](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-8)
 
-[Reading notes 9](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-Class-09)
+[Reading Notes 9](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-Class-09)
 
