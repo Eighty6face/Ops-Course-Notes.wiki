@@ -21,3 +21,5 @@
 [Reading Notes 9](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-Class-09)
 
 [Reading Notes 1 (201)](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-notes-class-1-(201))
+
+[Reading Notes 2 (201)](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-class-2-(201))
