@@ -48,3 +48,5 @@
 [Reading Notes 14 (201) ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-14-(201))
 
 [Reading Notes 1 (301) ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-1-(301))
+
+[Reading Notes 2 (301) ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-2-(301))
