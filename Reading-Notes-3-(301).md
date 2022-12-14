@@ -1,7 +1,7 @@
 Alex Wise
 12/14/2022
 
-#CIDR Block notation 
+# CIDR Block notation 
 
 A CIDR is simply a block of IP addresses developed for use while creating a network.without being wasteful. An IPV4 is usually represented by an 8-bit decimal number (Example 127.0.0.0) and all four octets add up to 32 bits for a range of 0.0.0.0-255.255.255.255 and after the final digit, a “/” represents how many bits make up the mask
 
