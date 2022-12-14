@@ -50,3 +50,5 @@
 [Reading Notes 1 (301) ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-1-(301))
 
 [Reading Notes 2 (301) ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-2-(301))
+
+[Reading Notes 3 (301) ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-3-(301))
