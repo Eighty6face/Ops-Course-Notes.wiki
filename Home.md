@@ -54,3 +54,5 @@
 [Reading Notes 3 (301) ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-3-(301))
 
 [Reading Notes 4 (301) ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-4-(301))
+
+[Reading Notes 5 (301) ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-5-(301))
