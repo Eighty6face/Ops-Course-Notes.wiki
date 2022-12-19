@@ -59,3 +59,5 @@
 [Reading Notes 4 (301) ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-4-(301))
 
 [Reading Notes 5 (301) ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-5-(301))
+
+[Reading Notes 6 (301) - NAT ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-6-(301))
