@@ -63,3 +63,5 @@
 [Reading Notes 6 (301) - NAT ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-6-(301))
 
 [Reading notes 7 (301)- NGINX](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-7-(301)--NGINX)
+
+[Reading Notes 8 (301)- RADIUS concepts ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-8-(301)---RADIUS-concepts)
