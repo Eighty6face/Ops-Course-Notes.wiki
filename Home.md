@@ -65,3 +65,5 @@
 [Reading notes 7 (301)- NGINX](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-7-(301)--NGINX)
 
 [Reading Notes 8 (301)- RADIUS concepts ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-8-(301)---RADIUS-concepts)
+
+[Reading notes 9 (301)- Network TAPS ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-8-(301)---Network-TAP)
