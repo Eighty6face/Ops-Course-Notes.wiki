@@ -67,3 +67,5 @@
 [Reading Notes 8 (301)- RADIUS concepts ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-8-(301)---RADIUS-concepts)
 
 [Reading notes 9 (301)- Network TAPS ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-8-(301)---Network-TAP)
+
+[Reading Notes 10 (301) - Virtual private netwrok](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-10-(301)--Virtual-private-cloud)
