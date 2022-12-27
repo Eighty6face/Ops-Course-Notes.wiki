@@ -68,4 +68,7 @@
 
 [Reading notes 9 (301)- Network TAPS ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-8-(301)---Network-TAP)
 
-[Reading Notes 10 (301) - Virtual private netwrok](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-10-(301)--Virtual-private-cloud)
+[Reading Notes 10 (301) - Virtual private network](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-10-(301)--Virtual-private-cloud)
+
+[Reading Notes 11 (301)- Windows VS Windows Server ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-11-(301)--WIndows-VS--Windows-Server)
+
