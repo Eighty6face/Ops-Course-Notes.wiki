@@ -72,5 +72,7 @@
 
 [Reading Notes 11 (301)- Windows VS Windows Server ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-11-(301)--WIndows-VS--Windows-Server)
 
-[Reading Notes 12 (301) - WIndows Domain](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-12-(301)---Windows-Domain)
+[Reading Notes 12 (301) - Windows Domain](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-12-(301)---Windows-Domain)
+
+[Reading Notes 13 (301)- Active Directory](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-13-(301)--Active-Directory)
 
