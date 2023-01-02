@@ -1,7 +1,7 @@
 Alex Wise
 01/02/2023
 
-# What is Group Policy and what role does it play in Data Security?\
+# What is Group Policy and what role does it play in Data Security?
 
 	Group Policy is a feature in Microsoft Windows that allows administrators to define and enforce policies for user accounts and computer accounts in an Active Directory domain. It allows administrators to set various restrictions and configurations for users and computers, including data security policies.
 
