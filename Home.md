@@ -77,3 +77,6 @@
 [Reading Notes 13 (301)- Active Directory](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-13-(301)--Active-Directory)
 
 [Reading Notes 14 (301)- Group Policy and its role in Data Security](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-14-(301)-Group-Policy-and-its-role-in-Data-Security)
+
+# Reading Notes (401)
+[Reading Notes -Growth Mindset ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-401--Growth-Mindset)
