@@ -82,3 +82,5 @@
 [Reading Notes -Growth Mindset ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-401--Growth-Mindset)
 
 [Reading Notes 1 (401)- Strategic Policy Development](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-1-(401)--Strategic-Policy-Development)
+
+[Reading Notes (401) - Computer abstractions on AWS](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-(401)---Computer-Abstractions-on-AWS)
