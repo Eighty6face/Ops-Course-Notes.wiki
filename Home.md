@@ -85,7 +85,7 @@
 
 [Reading Notes 2 (401) - Computer abstractions on AWS](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-(401)---Computer-Abstractions-on-AWS)
 
-[Reading Notes 3 (401) - CISSP Domain[Reading Notes 6(401)-  Applying the CIA triad to your enterprise file transfer ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-notes-6(401)--Applying-the-triad-to-your-enterprise-file-transfer) 1: Security and risk management](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-notes-3-(401)---CISSP-domain-1:-Security-and-risk-management)
+[Reading Notes 3 (401) - CISSP Domain [Security and risk management](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-notes-3-(401)---CISSP-domain-1:-Security-and-risk-management)
 
 [Reading Notes 4 (401) - CIS Benchmark](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-4-(401)---CIS-Benchmarks)
 
