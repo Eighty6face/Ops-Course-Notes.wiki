@@ -89,3 +89,5 @@
 
 [Reading Notes 4 (401) - CIS Benchmark](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-4-(401)---CIS-Benchmarks)
 
+[Reading Notes 6 (401) - Applying the CIA triad to your enterprise file transfer](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-notes-6(401)--Applying-the-triad-to-your-enterprise-file-transfer)
+
