@@ -94,3 +94,5 @@
 [Reading Notes 7 (401) - Definition of Data In Transit vs. Data At Rest](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-7-(401)---Definition-of-data-in-transit-VS-data-at-rest)
 
 [Reading Notes 8 (401) - What is Data Loss Prevention (DLP)?](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-8-(401)----What-is-Data-Loss-Prevention-(DLP)%3F)
+
+[Reading Notes 9 (401) - What is public key Infrastructure (PKI)?](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-9-(401)---Public-Key-Infrastructure-(PKI)%3F)
