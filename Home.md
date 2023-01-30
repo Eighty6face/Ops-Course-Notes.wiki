@@ -96,3 +96,5 @@
 [Reading Notes 8 (401) - What is Data Loss Prevention (DLP)?](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-8-(401)----What-is-Data-Loss-Prevention-(DLP)%3F)
 
 [Reading Notes 9 (401) - What is public key Infrastructure (PKI)?](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-9-(401)---Public-Key-Infrastructure-(PKI)%3F)
+
+[Reading Notes 11 (401) -  Setting up a Splunk SIEM](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-11-(401)----Setting-up-Splunk-SIEM)
