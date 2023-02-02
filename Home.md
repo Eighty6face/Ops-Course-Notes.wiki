@@ -100,3 +100,5 @@
 [Reading Notes 11 (401) -  Setting up a Splunk SIEM](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-11-(401)----Setting-up-Splunk-SIEM)
 
 [Reading Notes 12 (401) - What is a SOC?](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-12-(401)---What-is-a-SOC%3F)
+
+[Reading Notes 13 (401) - What is a reverse proxy?](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-13-(401)---What-is-a-reverse-proxy%3F)
