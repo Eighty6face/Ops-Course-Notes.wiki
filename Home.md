@@ -102,3 +102,5 @@
 [Reading Notes 12 (401) - What is a SOC?](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-12-(401)---What-is-a-SOC%3F)
 
 [Reading Notes 13 (401) - What is a reverse proxy?](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-13-(401)---What-is-a-reverse-proxy%3F)
+
+[Reading Notes 14 (401) - The Pro's and Con's of intrusion detection systems ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-14-(401)---The-Pros-&-Cons-of-Intrusion-Detection-Systems)
