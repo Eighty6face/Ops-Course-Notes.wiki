@@ -106,3 +106,5 @@
 [Reading Notes 14 (401) - The Pro's and Con's of intrusion detection systems ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-14-(401)---The-Pros-&-Cons-of-Intrusion-Detection-Systems)
 
 [Reading Notes 16 (401) - Lessons learned from the Capital One Data Breach ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-16-(401)---Lessons-learned-from-the-Capital-One-data-breach)
+
+[Reading Notes 17 (401) - What is a virtual private cloud (VPC)?](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-17-(401)---What-is-a-virtual-private-cloud-(VPC)%3F)
