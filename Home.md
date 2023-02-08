@@ -108,3 +108,5 @@
 [Reading Notes 16 (401) - Lessons learned from the Capital One Data Breach ](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-16-(401)---Lessons-learned-from-the-Capital-One-data-breach)
 
 [Reading Notes 17 (401) - What is a virtual private cloud (VPC)?](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-17-(401)---What-is-a-virtual-private-cloud-(VPC)%3F)
+
+[Reading Notes 18 (401) - Intro to AWS Cloudwatch](https://github.com/Eighty6face/Ops-Course-Notes/wiki/Reading-Notes-18-(401)---Intro-to-AWS-Cloudwatch)
